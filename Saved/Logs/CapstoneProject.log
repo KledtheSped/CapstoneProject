@@ -870,3 +870,348 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.02-10.21.52:836][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../repos/CapstoneProject/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
 [2026.12.02-10.21.52:842][  0]LogShaderCompilers: Display: Autogen file is unchanged, skipping write.
 [2026.12.02-10.21.58:982][  0]LogTurnkeySupport: Completed SDK detection: ExitCode = 0
+[2026.12.02-10.22.17:740][  0]LogSlate: Using FreeType 2.10.0
+[2026.12.02-10.22.17:753][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.12.02-10.22.17:758][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png' error.
+[2026.12.02-10.22.17:758][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png]
+[2026.12.02-10.22.17:758][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png' error.
+[2026.12.02-10.22.17:758][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png]
+[2026.12.02-10.22.17:784][  0]LogAssetRegistry: FAssetRegistry took 0.0022 seconds to start up
+[2026.12.02-10.22.17:785][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.12.02-10.22.17:890][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.000s loading caches ../../../../../../repos/CapstoneProject/Intermediate/CachedAssetRegistry_*.bin.
+[2026.12.02-10.22.18:086][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.12.02-10.22.18:086][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.12.02-10.22.18:137][  0]LogDeviceProfileManager: Active device profile: [00000259BF52C300][00000259B0C27800 66] WindowsEditor
+[2026.12.02-10.22.18:137][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.12.02-10.22.18:140][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-10.22.18:147][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: FinalIfAvailable (editor).
+[2026.12.02-10.22.18:147][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.12.02-10.22.18:147][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.12.02-10.22.18:174][  0]LogTurnkeySupport: Turnkey Platform: Win64: (Status=Valid, MinAllowed_Sdk=10.0.19041.0, MaxAllowed_Sdk=10.9.99999.0, Current_Sdk=10.0.22621.0, Allowed_AutoSdk=10.0.22621.0, Current_AutoSdk=, Flags="InstalledSdk_ValidVersionExists, Sdk_HasBestVersion")
+[2026.12.02-10.22.18:178][  0]LogTurnkeySupport: Running Turnkey device detection: ' -ScriptsForProject="C:/repos/CapstoneProject/CapstoneProject.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/repos/CapstoneProject/Intermediate/TurnkeyReport_1.log" -log="C:/repos/CapstoneProject/Intermediate/TurnkeyLog_1.log" -project="C:/repos/CapstoneProject/CapstoneProject.uproject"  -Device=Win64@DESKTOP-MUS29MF'
+[2026.12.02-10.22.18:178][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""C:/Program Files/Epic Games/UE_5.6/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/repos/CapstoneProject/CapstoneProject.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/repos/CapstoneProject/Intermediate/TurnkeyReport_1.log" -log="C:/repos/CapstoneProject/Intermediate/TurnkeyLog_1.log" -project="C:/repos/CapstoneProject/CapstoneProject.uproject"  -Device=Win64@DESKTOP-MUS29MF" -nocompile -nocompileuat ]
+[2026.12.02-10.22.18:242][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:246][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness because of a recursive sync load
+[2026.12.02-10.22.18:246][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:247][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:251][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec because of a recursive sync load
+[2026.12.02-10.22.18:251][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:251][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:268][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/EngineMaterials/T_Default_Material_Grid_M because of a recursive sync load
+[2026.12.02-10.22.18:268][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/EngineMaterials/T_Default_Material_Grid_N because of a recursive sync load
+[2026.12.02-10.22.18:271][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade because of a recursive sync load
+[2026.12.02-10.22.18:271][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:281][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:285][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:294][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultLightFunctionMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultDiffuse because of a recursive sync load
+[2026.12.02-10.22.18:294][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultLightFunctionMaterial is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components because of a recursive sync load
+[2026.12.02-10.22.18:296][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultLightFunctionMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultPostProcessMaterial because of a recursive sync load
+[2026.12.02-10.22.18:296][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:328][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultDeferredDecalMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultLightFunctionMaterial because of a recursive sync load
+[2026.12.02-10.22.18:328][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:344][  0]LogStreaming: Display: Package /Engine/EngineMaterials/WorldGridMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultDeferredDecalMaterial because of a recursive sync load
+[2026.12.02-10.22.18:344][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:355][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/EngineMaterials/WorldGridMaterial because of a recursive sync load
+[2026.12.02-10.22.18:355][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.18:611][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.12.02-10.22.18:611][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.12.02-10.22.18:611][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.12.02-10.22.18:611][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.12.02-10.22.18:611][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.12.02-10.22.19:245][  0]LogTurnkeySupport: Completed device detection: Code = 0
+[2026.12.02-10.22.19:625][  0]LogConfig: Applying CVar settings from Section [/Script/CQTest.CQTestSettings] File [Engine]
+[2026.12.02-10.22.19:695][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.12.02-10.22.19:695][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.12.02-10.22.19:695][  0]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: NetActorFactory name: NetActorFactory id: 0
+[2026.12.02-10.22.19:695][  0]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: NetSubObjectFactory name: NetSubObjectFactory id: 1
+[2026.12.02-10.22.19:700][  0]LogLiveCoding: Display: Starting LiveCoding
+[2026.12.02-10.22.19:701][  0]LogLiveCoding: Display: LiveCodingConsole Arguments: UnrealEditor Win64 Development
+[2026.12.02-10.22.19:702][  0]LogLiveCoding: Display: First instance in process group "UE_CapstoneProject_0xd65d8387", spawning console
+[2026.12.02-10.22.19:707][  0]LogLiveCoding: Display: Waiting for server
+[2026.12.02-10.22.19:753][  0]LogSlate: Border
+[2026.12.02-10.22.19:753][  0]LogSlate: BreadcrumbButton
+[2026.12.02-10.22.19:753][  0]LogSlate: Brushes.Title
+[2026.12.02-10.22.19:753][  0]LogSlate: ColorPicker.ColorThemes
+[2026.12.02-10.22.19:753][  0]LogSlate: Default
+[2026.12.02-10.22.19:753][  0]LogSlate: Icons.Save
+[2026.12.02-10.22.19:753][  0]LogSlate: Icons.Toolbar.Settings
+[2026.12.02-10.22.19:753][  0]LogSlate: ListView
+[2026.12.02-10.22.19:753][  0]LogSlate: SoftwareCursor_CardinalCross
+[2026.12.02-10.22.19:753][  0]LogSlate: SoftwareCursor_Grab
+[2026.12.02-10.22.19:753][  0]LogSlate: TableView.DarkRow
+[2026.12.02-10.22.19:753][  0]LogSlate: TableView.Row
+[2026.12.02-10.22.19:753][  0]LogSlate: TreeView
+[2026.12.02-10.22.19:965][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.12.02-10.22.19:967][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 2.427 ms
+[2026.12.02-10.22.20:019][  0]LogInit: XR: Instanced Stereo Rendering is Disabled
+[2026.12.02-10.22.20:019][  0]LogInit: XR: MultiViewport is Disabled
+[2026.12.02-10.22.20:019][  0]LogInit: XR: Mobile Multiview is Disabled
+[2026.12.02-10.22.20:030][  0]LogTurnkeySupport: Turnkey Device: Win64@DESKTOP-MUS29MF: (Name=DESKTOP-MUS29MF, Type=Computer, Status=Valid, MinAllowed=10.0.19041.0, MaxAllowed=, Current=10.0.26300.0, Flags="Device_InstallSoftwareValid")
+[2026.12.02-10.22.20:069][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.12.02-10.22.20:349][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: E525220B051F42A48000000000004200 | Instance: 63BD921A4950FB391F1D23BF1A002653 (DESKTOP-MUS29MF-26692).
+[2026.12.02-10.22.20:698][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.12.02-10.22.20:699][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.12.02-10.22.20:717][  0]LogMetaSound: MetaSound Engine Initialized
+[2026.12.02-10.22.20:745][  0]LogLiveCoding: Display: Successfully initialized, removing startup thread
+[2026.12.02-10.22.20:922][  0]LogUdpMessaging: Display: Work queue size set to 1024.
+[2026.12.02-10.22.20:922][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.12.02-10.22.20:922][  0]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:56514'.
+[2026.12.02-10.22.20:925][  0]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.20:928][  0]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.20:933][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT: Available graphics and compute adapters:
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT: Selecting NPU adapter: NVIDIA GeForce RTX 3090
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT: MakeRuntimeORTDml:
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   DirectML:  yes
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   RHI D3D12: yes
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   D3D12:     yes
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   NPU:       yes
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT: Interface availability:
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   GPU: yes
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   RDG: yes
+[2026.12.02-10.22.20:969][  0]LogNNERuntimeORT:   NPU: yes
+[2026.12.02-10.22.20:970][  0]LogNNERuntimeORT: Available graphics and compute adapters:
+[2026.12.02-10.22.20:970][  0]LogNNERuntimeORT: Selecting NPU adapter: NVIDIA GeForce RTX 3090
+[2026.12.02-10.22.21:579][  0]LogChaosVDEditor: [FChaosVDExtensionsManager::RegisterExtension] Registering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.02-10.22.21:579][  0]LogChaosVDEditor: [FChaosVDExtensionsManager::RegisterExtension] Registering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.02-10.22.21:621][  0]LogTimingProfiler: Initialize
+[2026.12.02-10.22.21:621][  0]LogTimingProfiler: OnSessionChanged
+[2026.12.02-10.22.21:621][  0]LoadingProfiler: Initialize
+[2026.12.02-10.22.21:622][  0]LoadingProfiler: OnSessionChanged
+[2026.12.02-10.22.21:622][  0]LogNetworkingProfiler: Initialize
+[2026.12.02-10.22.21:623][  0]LogNetworkingProfiler: OnSessionChanged
+[2026.12.02-10.22.21:623][  0]LogMemoryProfiler: Initialize
+[2026.12.02-10.22.21:623][  0]LogMemoryProfiler: OnSessionChanged
+[2026.12.02-10.22.22:260][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.12.02-10.22.22:274][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.02-10.22.22:274][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.02-10.22.22:392][  0]SourceControl: Revision control is disabled
+[2026.12.02-10.22.22:418][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/Common/ButtonHoverHint.png' error.
+[2026.12.02-10.22.22:418][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/Icons/doc_16x.png' error.
+[2026.12.02-10.22.22:418][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/Icons/doc_16x.png] file: [../../../Engine/Content/Slate/Icons/doc_16x.png]
+[2026.12.02-10.22.22:418][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png] file: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png]
+[2026.12.02-10.22.22:441][  0]SourceControl: Revision control is disabled
+[2026.12.02-10.22.22:542][  0]LogConfig: Applying CVar settings from Section [/Script/NNEDenoiser.NNEDenoiserSettings] File [Engine]
+[2026.12.02-10.22.22:884][  0]LogCollectionManager: Loaded 0 collections in 0.001458 seconds
+[2026.12.02-10.22.22:886][  0]LogFileCache: Scanning file cache for directory 'C:/repos/CapstoneProject/Saved/Collections/' took 0.00s
+[2026.12.02-10.22.22:888][  0]LogFileCache: Scanning file cache for directory 'C:/repos/CapstoneProject/Content/Developers/nicho/Collections/' took 0.00s
+[2026.12.02-10.22.22:890][  0]LogFileCache: Scanning file cache for directory 'C:/repos/CapstoneProject/Content/Collections/' took 0.00s
+[2026.12.02-10.22.23:007][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png' error.
+[2026.12.02-10.22.23:007][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png]
+[2026.12.02-10.22.23:007][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png' error.
+[2026.12.02-10.22.23:007][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png]
+[2026.12.02-10.22.23:033][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/Icons/doc_16x.png' error.
+[2026.12.02-10.22.23:033][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/Icons/doc_16x.png] file: [../../../Engine/Content/Slate/Icons/doc_16x.png]
+[2026.12.02-10.22.23:033][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/Common/ButtonHoverHint.png' error.
+[2026.12.02-10.22.23:033][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png] file: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png]
+[2026.12.02-10.22.23:060][  0]LogEOSSDK: LogEOS: [Boot] EOSSDK Version 1.17.0-41373641 booting at 2026-12-02T10:22:23.060Z using C
+[2026.12.02-10.22.23:061][  0]LogEOSSDK: LogEOS: [Boot] EOSSDK Platform Properties [OS=Windows/10.0.26100.10068.64bit, ClientId=xyza7891REBVsEqSJRRNXmlS7EQHM459, ProductId=86f32f1151354e7cb39c12f8ab2c22a3, SandboxId=a01927f7421a4d4995673fe30ef46945, DeploymentId=a652a72ea1664dcab3a467891eea5f30, ProductName=CapstoneProject, ProductVersion=++UE5+Release-5.6-CL-43139311, IsServer=false, Flags=DisableOverlay]
+[2026.12.02-10.22.23:061][  0]LogEOSSDK: LogEOSAnalytics: Start Session (User: ...)
+[2026.12.02-10.22.23:062][  0]LogEOSSDK: LogEOSOverlay: Overlay will not load, because it was explicitly disabled when creating the platform
+[2026.12.02-10.22.23:067][  0]LogEOSSDK: LogEOSAntiCheat: [AntiCheatClient] Anti-cheat client not available. Verify that the game was started using the anti-cheat bootstrapper if you intend to use it.
+[2026.12.02-10.22.23:068][  0]LogEOSSDK: LogEOS: SetApplicationStatus - OldStatus: EOS_AS_Foreground, NewStatus: EOS_AS_Foreground, Current Time: 0001.01.01-00.00.00
+[2026.12.02-10.22.23:068][  0]LogEOSSDK: LogEOS: SetNetworkStatus - OldStatus: EOS_NS_Online, NewStatus: EOS_NS_Online
+[2026.12.02-10.22.23:068][  0]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 0.000065
+[2026.12.02-10.22.23:068][  0]LogFab: Plugin initialized. VersionName: 0.0.9 (Version: 9) - Engine Version 5.6.0-43139311+++UE5+Release-5.6
+[2026.12.02-10.22.23:163][  0]LogUObjectArray: 42479 objects as part of root set at end of initial load.
+[2026.12.02-10.22.23:163][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.12.02-10.22.23:277][  0]LogEngine: Initializing Engine...
+[2026.12.02-10.22.23:532][  0]LogStylusInput: Initializing StylusInput subsystem.
+[2026.12.02-10.22.23:532][  0]LogTedsSettings: UTedsSettingsEditorSubsystem::Initialize
+[2026.12.02-10.22.23:896][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.11.dll
+[2026.12.02-10.22.23:937][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.12.dll
+[2026.12.02-10.22.23:968][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled
+[2026.12.02-10.22.23:982][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.12.02-10.22.23:982][  0]LogInit: Texture streaming: Enabled
+[2026.12.02-10.22.23:995][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::StartSession ( APIServer = https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data. AppVersion = 5.6.0-43139311+++UE5+Release-5.6 )
+[2026.12.02-10.22.24:008][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.12.02-10.22.24:021][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-10.22.24:026][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-10.22.24:026][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-10.22.24:042][  0]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.02-10.22.24:098][  0]LogAudioMixer: Display: Using Audio Hardware Device Headphones (A50 Game)
+[2026.12.02-10.22.24:099][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-10.22.24:125][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-10.22.24:125][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-10.22.24:125][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2026.12.02-10.22.24:125][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.12.02-10.22.24:127][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.12.02-10.22.24:127][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=1
+[2026.12.02-10.22.24:127][  0]LogInit: FAudioDevice initialized with ID 1.
+[2026.12.02-10.22.24:127][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.12.02-10.22.24:127][  0]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 1
+[2026.12.02-10.22.24:143][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.12.02-10.22.24:147][  0]LogInit: Undo buffer set to 256 MB
+[2026.12.02-10.22.24:147][  0]LogInit: Transaction tracking system initialized
+[2026.12.02-10.22.24:169][  0]LogSourceControl: Display: Uncontrolled Changelist persistency file loaded ../../../../../../repos/CapstoneProject/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.02-10.22.24:245][  0]LocalizationService: Localization service is disabled
+[2026.12.02-10.22.24:346][  0]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.24:698][  0]LogNNEDenoiser: Ray Tracing is not enabled, therefore NNEDenoiser is not registered!
+[2026.12.02-10.22.24:706][  0]LogFileCache: Scanning file cache for directory 'C:/repos/CapstoneProject/Content/' took 0.03s
+[2026.12.02-10.22.24:746][  0]LogPython: Python enabled via CVar 'Engine.Python.IsEnabledByDefault'
+[2026.12.02-10.22.24:746][  0]LogPython: Using Python 3.11.8
+[2026.12.02-10.22.24:865][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.12.02-10.22.25:386][  0]LogLevelSequenceEditor: LevelSequenceEditor subsystem initialized.
+[2026.12.02-10.22.25:445][  0]LogEditorDataStorage: Initializing
+[2026.12.02-10.22.25:450][  0]LogEditorDataStorage: Initialized
+[2026.12.02-10.22.25:456][  0]LogCore: Display: GameplayInsights module auto-connecting to local trace server...
+[2026.12.02-10.22.25:507][  0]LogAssetRegistry: Display: Triggering cache save on discovery complete
+[2026.12.02-10.22.25:531][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.12.02-10.22.25:534][  0]SourceControl: Revision control is disabled
+[2026.12.02-10.22.25:534][  0]LogUnrealEdMisc: Loading editor; pre map load, took 44.265
+[2026.12.02-10.22.25:539][  0]Cmd: MAP LOAD FILE="../../../../../../repos/CapstoneProject/Content/TopDown/Lvl_TopDown.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.02-10.22.25:541][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-10.22.25:542][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-10.22.25:558][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.02-10.22.25:560][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.02-10.22.26:503][  0]LogAssetRegistry: Display: Asset registry cache written as 70.7 MiB to ../../../../../../repos/CapstoneProject/Intermediate/CachedAssetRegistry_*.bin
+[2026.12.02-10.22.26:888][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lvl_TopDown'.
+[2026.12.02-10.22.26:888][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_TopDown
+[2026.12.02-10.22.26:890][  0]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_TopDown)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2026.12.02-10.22.26:890][  0]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.02-10.22.26:890][  0]LogWorldPartition: UWorldPartition::Initialize : World = /Game/TopDown/Lvl_TopDown.Lvl_TopDown, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.02-10.22.27:098][  0]LogStreaming: Display: Flushing package /Engine/EditorResources/S_Pawn (state: WaitingForIo) recursively from another package /Game/__ExternalActors__/TopDown/Lvl_TopDown/3/CK/7PKETO4DQSG5PAP5OUCZZ5 (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.27:103][  0]LogStreaming: Display: Package /Game/__ExternalActors__/TopDown/Lvl_TopDown/3/CK/7PKETO4DQSG5PAP5OUCZZ5 is adding a dynamic import to package /Engine/EditorResources/S_Pawn because of a recursive sync load
+[2026.12.02-10.22.27:103][  0]LogStreaming: Display: Flushing package /Engine/EditorResources/S_Pawn (state: DeferredPostLoad) recursively from another package /Game/__ExternalActors__/TopDown/Lvl_TopDown/3/CK/7PKETO4DQSG5PAP5OUCZZ5 (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.12.02-10.22.27:155][  0]LogWorldPartition: Display: WorldPartition initialize took 264.629 ms
+[2026.12.02-10.22.27:243][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.02-10.22.27:244][  0]LogNavigation: Warning: Recreating dtNavMesh instance due mismatch in number of bytes required to store serialized maxTiles (384, 9 bits) vs calculated maxtiles (936, 10 bits)
+[2026.12.02-10.22.27:263][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2026.12.02-10.22.27:264][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.02-10.22.27:265][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.781ms to complete.
+[2026.12.02-10.22.27:291][  0]LogUnrealEdMisc: Total Editor Startup Time, took 46.022
+[2026.12.02-10.22.27:365][  0]LogPlacementMode: Display: The Asset Registry is not yet fully loaded so some placeable classes might be missing.
+[2026.12.02-10.22.27:467][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-10.22.27:526][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-10.22.27:588][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-10.22.27:648][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-10.22.27:784][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:793][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/StarterContent.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:793][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:799][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:799][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:805][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:806][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:812][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:814][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:821][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:821][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:828][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:828][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:835][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:836][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:847][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:847][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:853][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2026.12.02-10.22.27:853][  0]LogPakFile: Initializing PakPlatformFile
+[2026.12.02-10.22.27:860][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.6/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2026.12.02-10.22.28:278][  0]LogSlate: Took 0.006462 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.12.02-10.22.28:286][  0]LogSlate: Took 0.004949 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.12.02-10.22.28:291][  0]LogSlate: Took 0.004947 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.12.02-10.22.28:750][  0]LogStall: Startup...
+[2026.12.02-10.22.28:752][  0]LogStall: Startup complete.
+[2026.12.02-10.22.28:756][  0]LogLoad: (Engine Initialization) Total time: 47.49 seconds
+[2026.12.02-10.22.29:026][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.12.02-10.22.29:026][  0]LogCsvProfiler: Display: Metadata set : streamingpoolsizemb="1000"
+[2026.12.02-10.22.29:198][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-10.22.29:200][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.6/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... started...
+[2026.12.02-10.22.29:435][  0]LogPython: registering <class 'ControlRigWorkflows.workflow_deformation_rig_preset.provider'>
+
+[2026.12.02-10.22.29:441][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.6/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... took 241.420 ms
+[2026.12.02-10.22.29:484][  0]LogLiveCoding: Display: LiveCodingConsole Arguments: CapstoneProjectEditor Win64 Development
+[2026.12.02-10.22.29:709][  1]LogAssetRegistry: AssetRegistryGather time 0.2480s: AssetDataDiscovery 0.0594s, AssetDataGather 0.1000s, StoreResults 0.0886s. Wall time 11.9270s.
+	NumCachedDirectories 0. NumUncachedDirectories 1797. NumCachedFiles 7822. NumUncachedFiles 33.
+	BackgroundTickInterruptions 0.
+[2026.12.02-10.22.29:743][  1]LogPlacementMode: Display: The Asset Registry is done with its initial scan, the list of placeable classes has been updated.
+[2026.12.02-10.22.29:752][  1]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000000 seconds (updated 0 objects)
+[2026.12.02-10.22.29:752][  1]LogSourceControl: Uncontrolled asset discovery started...
+[2026.12.02-10.22.29:776][  1]LogSlate: Took 0.005220 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.12.02-10.22.30:021][  2]LogEOSSDK: LogEOS: SDK Config Platform Update Request Successful, Time: 6.735692
+[2026.12.02-10.22.30:023][  2]LogEOSSDK: LogEOSAnalytics: EOS SDK Analytics disabled for route [1].
+[2026.12.02-10.22.30:024][  2]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6.953714
+[2026.12.02-10.22.30:216][  2]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:61246'.
+[2026.12.02-10.22.30:219][  2]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.30:223][  2]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.30:245][  3]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.30:639][  5]LogSourceControl: Uncontrolled asset discovery finished in 0.888006 seconds (Found 7831 uncontrolled assets)
+[2026.12.02-10.22.31:233][  6]LogEOSSDK: LogEOSAnalytics: Start Session (User: ...)
+[2026.12.02-10.22.31:491][ 14]LogEOSSDK: LogEOS: SDK Config Product Update Request Successful, Time: 8.416694
+[2026.12.02-10.22.31:493][ 14]LogEOSSDK: LogEOS: SDK Config Data - Watermark: 514322980
+[2026.12.02-10.22.31:493][ 14]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8.416694, Update Interval: 341.022369
+[2026.12.02-10.22.32:033][ 63]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:61247'.
+[2026.12.02-10.22.32:035][ 63]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.32:038][ 63]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.32:048][ 64]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.34:048][284]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:61248'.
+[2026.12.02-10.22.34:051][284]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.34:055][284]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.34:059][285]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.35:126][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_AiAgent.BP_AiAgent
+[2026.12.02-10.22.35:126][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_0
+[2026.12.02-10.22.35:164][411]LogStreaming: Display: FlushAsyncLoading(573): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-10.22.36:590][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_AgentManager.BP_AgentManager
+[2026.12.02-10.22.36:590][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_1
+[2026.12.02-10.22.36:713][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_RoomCorner.BP_RoomCorner
+[2026.12.02-10.22.36:714][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_2
+[2026.12.02-10.22.36:830][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_AiAgentController.BP_AiAgentController
+[2026.12.02-10.22.36:830][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_3
+[2026.12.02-10.22.36:949][411]LogAssetEditorSubsystem: Opening Asset editor for BehaviorTree /Game/Blueprints/BT_Agent.BT_Agent
+[2026.12.02-10.22.37:016][411]LogAssetEditorSubsystem: Opening Asset editor for EnvQuery /Game/Blueprints/EQ_PointMan.EQ_PointMan
+[2026.12.02-10.22.37:068][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_MyEQSTestingPawn.BP_MyEQSTestingPawn
+[2026.12.02-10.22.37:068][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_4
+[2026.12.02-10.22.37:189][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_SpectatorCamera.BP_SpectatorCamera
+[2026.12.02-10.22.37:190][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2026.12.02-10.22.37:307][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_EnemyAgent.BP_EnemyAgent
+[2026.12.02-10.22.37:308][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_6
+[2026.12.02-10.22.37:426][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BPI_TeamAgent.BPI_TeamAgent
+[2026.12.02-10.22.37:427][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_7
+[2026.12.02-10.22.37:510][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_DoorwayCheckpoint_Base.BP_DoorwayCheckpoint_Base
+[2026.12.02-10.22.37:511][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_8
+[2026.12.02-10.22.37:632][411]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Blueprints/BP_LevelManager.BP_LevelManager
+[2026.12.02-10.22.37:632][411]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_9
+[2026.12.02-10.22.38:208][411]LogSlate: Took 0.006130 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.12.02-10.22.38:209][411]LogSlate: Took 0.000209 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.12.02-10.22.38:478][412]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:60196'.
+[2026.12.02-10.22.38:480][412]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.38:484][412]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.38:488][413]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.40:494][625]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:60197'.
+[2026.12.02-10.22.40:496][625]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.40:501][625]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.40:504][626]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.42:509][695]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:49865'.
+[2026.12.02-10.22.42:512][695]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.42:516][695]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.42:713][696]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.44:523][701]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:49866'.
+[2026.12.02-10.22.44:526][701]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.44:530][701]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.44:713][702]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.46:541][746]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:49867'.
+[2026.12.02-10.22.46:543][746]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.46:548][746]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.46:552][747]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.48:659][827]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:51962'.
+[2026.12.02-10.22.48:662][827]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.48:667][827]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.48:855][828]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.50:676][833]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:51963'.
+[2026.12.02-10.22.50:680][833]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.50:684][833]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.50:855][834]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2026.12.02-10.22.52:692][839]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:51964'.
+[2026.12.02-10.22.52:695][839]LogUdpMessaging: Display: Added local interface '192.168.0.231' to multicast group '230.0.0.1:6666'
+[2026.12.02-10.22.52:700][839]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.12.02-10.22.52:854][840]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
